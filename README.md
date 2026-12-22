@@ -13,6 +13,10 @@ Herramienta web para organizar el avance de la carrera: registrar el estado de l
 - Promedio calculado con las notas de materias aprobadas que sean mayores o iguales a 4.
 - Persistencia de estados y notas en el navegador mediante `localStorage`.
 
+## Probar la herramienta
+
+**[Abrir la demo](https://andreslottersberger.github.io/Plan-de-estudios-ucsf/plancitodeestudio.html)**. El avance queda guardado en el navegador desde el que la uses.
+
 ## Cómo usarlo
 
 1. Descargá o cloná este repositorio.
